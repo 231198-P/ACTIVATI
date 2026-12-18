@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: acepta un origen HTTPS válido
+ok 1 - acepta un origen HTTPS válido
+  ---
+  duration_ms: 1.413355
+  type: 'test'
+  ...
+# Subtest: rechaza HTTP en producción
+ok 2 - rechaza HTTP en producción
+  ---
+  duration_ms: 0.318411
+  type: 'test'
+  ...
+# Subtest: rechaza URL con ruta o credenciales
+ok 3 - rechaza URL con ruta o credenciales
+  ---
+  duration_ms: 0.183166
+  type: 'test'
+  ...
+# Subtest: admite dominio Railway
+ok 4 - admite dominio Railway
+  ---
+  duration_ms: 1.215467
+  type: 'test'
+  ...
+# Subtest: producción exige todas las variables
+ok 5 - producción exige todas las variables
+  ---
+  duration_ms: 0.2851
+  type: 'test'
+  ...
+# Subtest: producción rechaza root
+ok 6 - producción rechaza root
+  ---
+  duration_ms: 0.369608
+  type: 'test'
+  ...
+# Subtest: producción rechaza proxy no previsto
+ok 7 - producción rechaza proxy no previsto
+  ---
+  duration_ms: 0.269097
+  type: 'test'
+  ...
+# Subtest: GA4 opcional y valida identificador
+ok 8 - GA4 opcional y valida identificador
+  ---
+  duration_ms: 0.18494
+  type: 'test'
+  ...
+# Subtest: CRUD de activo
+ok 9 - CRUD de activo
+  ---
+  duration_ms: 1.590162
+  type: 'test'
+  ...
+# Subtest: rechaza activo incompleto
+ok 10 - rechaza activo incompleto
+  ---
+  duration_ms: 0.65559
+  type: 'test'
+  ...
+# Subtest: rechaza códigos duplicados
+ok 11 - rechaza códigos duplicados
+  ---
+  duration_ms: 0.264089
+  type: 'test'
+  ...
+# Subtest: valida longitudes SQL de categoría y área
+ok 12 - valida longitudes SQL de categoría y área
+  ---
+  duration_ms: 0.278761
+  type: 'test'
+  ...
+# Subtest: rechaza estado inválido
+ok 13 - rechaza estado inválido
+  ---
+  duration_ms: 0.146972
+  type: 'test'
+  ...
+# Subtest: rechaza ID mal formado
+ok 14 - rechaza ID mal formado
+  ---
+  duration_ms: 0.220173
+  type: 'test'
+  ...
+# Subtest: CRUD mantenimiento y asociación
+ok 15 - CRUD mantenimiento y asociación
+  ---
+  duration_ms: 0.587587
+  type: 'test'
+  ...
+# Subtest: rechaza mantenimiento de activo inexistente
+ok 16 - rechaza mantenimiento de activo inexistente
+  ---
+  duration_ms: 0.137027
+  type: 'test'
+  ...
+# Subtest: impide eliminar activo con mantenimiento
+ok 17 - impide eliminar activo con mantenimiento
+  ---
+  duration_ms: 0.233312
+  type: 'test'
+  ...
+# Subtest: impide baja con mantenimiento pendiente
+ok 18 - impide baja con mantenimiento pendiente
+  ---
+  duration_ms: 0.201885
+  type: 'test'
+  ...
+# Subtest: rechaza costo negativo
+ok 19 - rechaza costo negativo
+  ---
+  duration_ms: 0.151959
+  type: 'test'
+  ...
+# Subtest: rechaza fecha imposible
+ok 20 - rechaza fecha imposible
+  ---
+  duration_ms: 0.064948
+  type: 'test'
+  ...
+# Subtest: filtra y pagina activos
+ok 21 - filtra y pagina activos
+  ---
+  duration_ms: 7.553191
+  type: 'test'
+  ...
+# Subtest: rechaza parámetro de filtro desconocido
+ok 22 - rechaza parámetro de filtro desconocido
+  ---
+  duration_ms: 0.240683
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 108.671627

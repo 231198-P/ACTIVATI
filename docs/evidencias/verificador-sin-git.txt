@@ -1,0 +1,56 @@
+REPORTE DE VERIFICACIÓN DEL PROYECTO
+Carpeta: /mnt/data/v4work/control-activos
+Fecha:   16/12/2026, 12:46:27 a. m.
+Node:    v22.16.0
+
+0. Repositorio y autoría (Git)
+------------------------------
+  [X]  La carpeta no es un repositorio Git (no hay historial que revisar).
+  [OK] .gitignore incluye node_modules y .env.
+
+Estructura detectada
+--------------------
+       package.json en (raíz): react, react-dom, react-router-dom, express, helmet, mysql2, bcryptjs, vite
+
+1. Versión 1 — Frontend en React
+--------------------------------
+  [OK] Proyecto React en (raíz)
+  [OK] 31 archivos de componentes (.jsx/.tsx).
+  [OK] useState usado 62 veces.
+  [OK] useEffect usado 15 veces.
+  [OK] React Router instalado; 19 rutas <Route> encontradas.
+  [OK] 6 formularios <form>.
+  [OK] Hay reglas responsive (@media o clases sm:/md:/lg:).
+       Para compilar el frontend agregue --build (requiere haber hecho npm install).
+
+2. Versión 2 — Backend con API REST
+-----------------------------------
+  [OK] Backend en (raíz)
+  [OK] Rutas: GET 25 · POST 5 · PUT/PATCH 3 · DELETE 2
+  [OK] CORS configurado (paquete cors o cabecera manual).
+  [OK] 5 archivos del frontend consumen la API (fetch/axios).
+  [OK] Backend organizado: 2 archivos de rutas/controladores.
+  [OK] El puerto se toma de process.env.PORT.
+
+3. Versión 3 — Base de datos, login y seguridad
+-----------------------------------------------
+  [OK] Base de datos: mysql2
+  [OK] Contraseñas con hash (bcrypt/bcryptjs/argon2).
+  [!]  No se encontró jsonwebtoken, express-session ni passport.
+  [OK] El backend menciona roles 64 veces.
+  [!]  Sin librería de validación: revisar que el backend valide los datos a mano.
+  [OK] No se detectaron consultas SQL armadas concatenando texto.
+
+4. Versión 4 — Despliegue y secretos
+------------------------------------
+  [OK] No se detectaron contraseñas ni claves escritas en el código.
+  [!]  El frontend tiene "localhost" fijo en: backend/cors.js, tests/api.test.js. En producción debe usar una variable (import.meta.env / process.env).
+  [OK] README.md con 523 palabras.
+  [OK] Hay archivos de configuración de despliegue (vercel.json, netlify.toml, _redirects, Dockerfile...).
+
+Resumen
+-------
+  21 correctos · 3 para revisar · 1 problemas
+  Este reporte orienta la revisión; la nota se decide viendo el sistema funcionar y con la defensa del estudiante.
+
+Reporte guardado en reporte-verificacion.txt
